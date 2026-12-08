@@ -1,0 +1,4 @@
+gothamchess,skibidi,3,600051
+tripleT,skibidi,2,27
+drake,skibidi,8,67
+jew,skibidi,7,1804
